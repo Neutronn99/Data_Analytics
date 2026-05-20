@@ -19,7 +19,6 @@ ENV/
 .ipynb_checkpoints/
 
 # Large data files
-*.csv
 *.xlsx
 *.xls
 
