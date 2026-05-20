@@ -17,7 +17,6 @@ ENV/
 
 # Jupyter Notebooks
 .ipynb_checkpoints/
-*.ipynb
 
 # Large data files
 *.csv
